@@ -32,9 +32,38 @@
             border: 3px solid #e0e0e0;
         }
         .name { font-size: 24px; font-weight: 600; color: #333; margin-bottom: 8px; }
-        .info { font-size: 16px; color: #666; line-height: 1.8; }
+        .info { font-size: 16px; color: #666; line-height: 1.8; margin-bottom: 24px; }
         .info span { display: block; }
+
+        .menu {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+        .menu a {
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        .menu a.home {
+            background: #333;
+            color: white;
+        }
+        .menu a.home:hover {
+            background: #555;
+        }
+        .menu a.spidy {
+            background: #e23636;
+            color: white;
+        }
+        .menu a.spidy:hover {
+            background: #c42a2a;
+        }
     </style>
+<base target="_blank">
 </head>
 <body>
     <div class="card">
@@ -43,7 +72,11 @@
         <div class="info">
             <span>Class: 242</span>
             <span>Student ID: 20242231</span>
-            <span>detail: I am a Chinese student</span>
+            <span>Detail: I am a Chinese student</span>
+        </div>
+        <div class="menu">
+            <a class="home" href="index.html">profile</a>
+            <a class="spidy" href="spidy.html">spidy</a>
         </div>
     </div>
 </body>
