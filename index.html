@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人信息展示</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            max-width: 360px;
+            width: 90%;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 24px;
+            border: 3px solid #e0e0e0;
+        }
+        .name { font-size: 24px; font-weight: 600; color: #333; margin-bottom: 8px; }
+        .info { font-size: 16px; color: #666; line-height: 1.8; }
+        .info span { display: block; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img class="avatar" src="你的照片.jpg" alt="我的照片">
+        <div class="name">Name: Chen JiaMing</div>
+        <div class="info">
+            <span>Class: 242</span>
+            <span>Student ID: 20242231</span>
+        </div>
+    </div>
+</body>
+</html>
